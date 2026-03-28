@@ -64,7 +64,7 @@ src/
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/MiguelAAV/matchgo-frontend.git
+git clone https://github.com/LTassoD/matchgo-frontend.git
 cd matchgo-frontend
 
 # Instalar dependencias
@@ -75,6 +75,26 @@ cp .env.example .env.local
 
 # Editar .env.local con tus credenciales de Supabase
 ```
+
+## Demo (Sin Backend)
+
+Para ver la interfaz sin necesidad del backend, usa el branch `demo`:
+
+```bash
+# Cambiar al branch demo
+git checkout demo
+
+# Instalar y ejecutar
+npm install
+npm run dev
+```
+
+El branch demo incluye:
+- Datos de ejemplo precargados
+- Dashboards funcionales (empresa y trabajador)
+- Vista previa completa de la UI
+
+> Para volver al código con backend real: `git checkout main`
 
 ## Variables de Entorno
 
